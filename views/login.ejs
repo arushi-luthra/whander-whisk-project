@@ -1,0 +1,31 @@
+<%- include('partials/header_login') %>
+
+    <body background="/forestbridge.jpg"> <!-- Background image set here -->
+
+        <div class="wrapper">
+            <div class="header">
+                <h1>Wander Whisk <span>| Login</span></h1>
+                <p>Discover unparalleled elegance</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Full Name</label>
+                    <input type="text" id="username" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="button">Login</button>
+                <div class="error-message" id="errorMessage"></div>
+            </form>
+
+            <div class="extra-options">
+                <p>New here?</p>
+                <a href="#">Register now</a>
+            </div>
+
+            <%- include('partials/footer_login') %>

@@ -1,0 +1,207 @@
+<%- include('partials/header_lunch') %>
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4">Lunch Menu</h1>
+            <p class="lead">Savor the finest midday dining experience</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Menu Categories -->
+        <section class="menu-categories mb-5">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <a href="#starters" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Starters</h3>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#mains" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Main Course</h3>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#sandwiches" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-bread-slice"></i>
+                        </div>
+                        <h3>Sandwiches</h3>
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#beverages" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-glass-martini-alt"></i>
+                        </div>
+                        <h3>Beverages</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Starters Section -->
+        <section id="starters" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-leaf"></i> Starters</h2>
+                <p>Begin your culinary journey</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/caesar-salad.jpg" alt="Caesar Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Caesar Salad <span class="price">$14</span></h3>
+                            <p>Crisp romaine lettuce, house-made croutons, shaved parmesan, and our signature Caesar
+                                dressing</p>
+                            <div class="dietary-info">
+                                <span><i class="fas fa-leaf"></i> Vegetarian Option</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/tomato-soup.jpg" alt="Tomato Soup">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Roasted Tomato Basil Soup <span class="price">$12</span></h3>
+                            <p>Slow-roasted tomatoes, fresh basil, cream, served with artisanal bread</p>
+                            <div class="dietary-info">
+                                <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Course Section -->
+        <section id="mains" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-utensils"></i> Main Course</h2>
+                <p>Expertly crafted entrées</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/salmon.jpg" alt="Grilled Salmon">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Grilled Atlantic Salmon <span class="price">$28</span></h3>
+                            <p>Herb-crusted salmon, quinoa pilaf, roasted vegetables, lemon butter sauce</p>
+                            <div class="dietary-info">
+                                <span><i class="fas fa-fish"></i> Seafood</span>
+                                <span><i class="fas fa-seedling"></i> Gluten-Free</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/pasta.jpg" alt="Pasta">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Truffle Mushroom Pasta <span class="price">$24</span></h3>
+                            <p>Fresh fettuccine, wild mushrooms, truffle cream sauce, parmesan</p>
+                            <div class="dietary-info">
+                                <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sandwiches Section -->
+        <section id="sandwiches" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-bread-slice"></i> Sandwiches</h2>
+                <p>Served with house-made chips or salad</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/chicken-sandwich.jpg" alt="Chicken Sandwich">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Grilled Chicken Club <span class="price">$16</span></h3>
+                            <p>Free-range chicken, avocado, bacon, lettuce, tomato, herb aioli on sourdough</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="/veggie-sandwich.jpg" alt="Veggie Sandwich">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Mediterranean Veggie <span class="price">$14</span></h3>
+                            <p>Grilled vegetables, hummus, feta, arugula, balsamic glaze on ciabatta</p>
+                            <div class="dietary-info">
+                                <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beverages Section -->
+        <section id="beverages" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-glass-martini-alt"></i> Beverages</h2>
+                <p>Refresh your palate</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="beverage-item">
+                        <h3>Refreshments</h3>
+                        <ul class="beverage-list">
+                            <li>Sparkling Water <span class="price">$4</span></li>
+                            <li>Fresh Lemonade <span class="price">$5</span></li>
+                            <li>Iced Tea <span class="price">$4</span></li>
+                            <li>Soft Drinks <span class="price">$3</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beverage-item">
+                        <h3>Wines by the Glass</h3>
+                        <ul class="beverage-list">
+                            <li>House White <span class="price">$8</span></li>
+                            <li>House Red <span class="price">$8</span></li>
+                            <li>Prosecco <span class="price">$9</span></li>
+                            <li>Rosé <span class="price">$9</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="beverage-item">
+                        <h3>Craft Cocktails</h3>
+                        <ul class="beverage-list">
+                            <li>Classic Mojito <span class="price">$12</span></li>
+                            <li>Aperol Spritz <span class="price">$13</span></li>
+                            <li>Gin & Tonic <span class="price">$11</span></li>
+                            <li>Moscow Mule <span class="price">$12</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <%- include('partials/footer_lunch') %>

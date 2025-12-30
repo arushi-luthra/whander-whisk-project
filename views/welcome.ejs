@@ -1,0 +1,80 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Welcome</title>
+</head>
+<body>
+    <h1>Welcome to Eventopia</h1>
+    <a href="/login">Login</a> | <a href="/register">Sign Up</a>
+</body>
+</html> -->
+
+
+<%- include('partials/header') %>
+
+    <!-- Hero Section with Background Video -->
+    <div class="hero-video-container">
+        <video autoplay muted loop playsinline class="background-video">
+            <source src="/hotel-1831072-1920.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <h1 class="display-4 fw-bold">Welcome to Wander Whisk</h1>
+            <p class="lead">Where Luxury Meets Comfort</p>
+            <a href="/departments" class="btn btn-primary btn-lg">Book Now</a>
+        </div>
+    </div>
+
+    <!-- Premium Services Section -->
+    <section class="premium-services">
+        <div class="container text-center">
+            <h2 class="section-title">Our Premium Services</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4">
+                    <div class="premium-card">
+                        <i class="fas fa-concierge-bell"></i>
+                        <h4>Concierge</h4>
+                        <p>Experience 24/7 personalized concierge assistance for all your needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="premium-card">
+                        <i class="fas fa-spa"></i>
+                        <h4>Spa & Wellness</h4>
+                        <p>Relax and rejuvenate with world-class spa treatments and wellness options.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="premium-card">
+                        <i class="fas fa-wine-glass-alt"></i>
+                        <h4>Fine Dining</h4>
+                        <p>Enjoy gourmet cuisine prepared by renowned chefs in luxury settings.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Stay updated with our latest offers and news</p>
+                    <form class="row g-3 justify-content-center" method="POST" action="/subscribe">
+                        <div class="col-auto">
+                            <input type="email" class="form-control" name="email" placeholder="Enter your email"
+                                required>
+                        </div>
+                        <div class="col-auto">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <%- include('partials/footer') %>

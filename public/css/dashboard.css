@@ -1,0 +1,292 @@
+:root {
+  --primary-color: #c8a97e; /* Soft gold */
+  --secondary-color: #0d0d0d; /* Dark background */
+  --accent-color: #d4af37; /* Bright gold */
+  --text-light: #ffffff;
+  --text-dark: #333333;
+  --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  padding-top: 76px;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  color: var(--text-light);
+}
+
+/* Navbar Styling */
+.navbar {
+  background: rgba(13, 13, 13, 0.95) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  color: var(--primary-color) !important;
+  font-weight: 700;
+}
+
+.navbar-brand img {
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+  transform: scale(1.1);
+}
+
+/* Dashboard Header */
+.dashboard-header {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('luxury-hotel.jpg');
+  background-size: cover;
+  background-position: center;
+  color: var(--text-light);
+  padding: 100px 0;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  animation: fadeInDown 1s ease;
+}
+
+.dashboard-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  animation: fadeInUp 1s ease;
+}
+
+/* Stats Cards */
+.stats-container {
+  margin-top: -50px;
+}
+
+.stat-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease;
+  color: var(--text-light);
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+}
+
+.stat-card i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.stat-card h3 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+/* Dashboard Sections */
+.dashboard-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #1a1a1a;
+  border-radius: 15px;
+  box-shadow: var(--card-shadow);
+  color: var(--text-light);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-header h2 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.section-header i {
+  color: var(--accent-color);
+  margin-right: 10px;
+}
+
+.view-all {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.view-all:hover {
+  color: var(--accent-color);
+}
+
+/* Cards Styling */
+.card {
+  background: #1a1a1a;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: all 0.3s ease;
+  color: var(--text-light);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  color: var(--primary-color);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+/* Booking Form */
+.booking-section {
+  background: linear-gradient(45deg, #111111, #1c1c1c);
+  color: var(--text-light);
+  padding: 30px;
+}
+
+.booking-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.form-label {
+  color: var(--text-light);
+}
+
+.form-control,
+.form-select {
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-light);
+}
+
+.form-control::placeholder {
+  color: #bbb;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: #000;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 12px var(--accent-color);
+}
+
+/* Footer */
+.footer {
+  background: var(--secondary-color);
+  padding: 60px 0 30px;
+  margin-top: 60px;
+}
+
+.footer h5 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.footer a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: var(--primary-color);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .stat-card {
+    margin-bottom: 20px;
+  }
+
+  .dashboard-header {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-header h1 {
+    font-size: 2rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .booking-form {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .stat-card i {
+    font-size: 2rem;
+  }
+
+  .stat-card h3 {
+    font-size: 1.5rem;
+  }
+}

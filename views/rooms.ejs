@@ -1,0 +1,71 @@
+<%- include('partials/header_room') %>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4"><%= heroTitle %></h1>
+            <p class="lead"><%= heroDescription %></p>
+        </div>
+    </header>
+    
+    <!-- Rooms Section -->
+    <section class="rooms-section container">
+        <div class="row g-4">
+            <% rooms.forEach(function(room) { %>
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <div class="room-image">
+                            <img src="<%= room.image %>" alt="<%= room.name %>">
+                            <div class="room-tag"><%= room.tag %></div>
+                        </div>
+                        <div class="room-info">
+                            <h2><%= room.name %></h2>
+                            <div class="room-meta">
+                                <span><i class="fas fa-bed"></i> <%= room.bedType %></span>
+                                <span><i class="fas fa-ruler-combined"></i> <%= room.size %> m²</span>
+                                <span><i class="fas fa-user-friends"></i> <%= room.guests %> Guests</span>
+                            </div>
+                            <div class="amenities">
+                                <% room.amenities.forEach(function(amenity) { %>
+                                    <span><i class="fas <%= amenity.icon %>"></i> <%= amenity.name %></span>
+                                <% }); %>
+                            </div>
+                            <p class="room-description">
+                                <%= room.description %>
+                            </p>
+                            <div class="room-price">
+                                <span class="price"><%= room.price %></span>
+                                <span class="per-night">per night</span>
+                            </div>
+                            <div class="room-buttons">
+                                <a href="<%= room.viewLink %>" class="btn btn-outline-primary">View Details</a>
+                                <a href="<%= room.bookingLink %>" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    </section>
+    
+    <!-- Room Features -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Rooms</h2>
+            <div class="row g-4">
+                <% features.forEach(function(feature) { %>
+                    <div class="col-md-3">
+                        <div class="feature-card">
+                            <i class="fas <%= feature.icon %>"></i>
+                            <h3><%= feature.name %></h3>
+                            <p><%= feature.description %></p>
+                        </div>
+                    </div>
+                <% }); %>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Footer -->
+    <%- include('partials/footer_room') %>

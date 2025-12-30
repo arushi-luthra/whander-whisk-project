@@ -1,0 +1,142 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+  <h1>Welcome to the Dashboard</h1>
+  <form action="/api/logout" method="POST">
+    <button type="submit">Logout</button>
+  </form>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+  <h1>Welcome to the Dashboard</h1>
+  <form action="/api/logout" method="POST">
+    <button type="submit">Logout</button>
+  </form>
+</body>
+</html> -->
+
+
+
+<%- include('partials/header_dashboard') %>
+  <main class="container dashboard-content">
+    <!-- Quick Stats -->
+    <div class="row stats-container mb-5">
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-hotel"></i>
+          <h3>150+</h3>
+          <p>Hotels Available</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>50+</h3>
+          <p>Destinations</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-concierge-bell"></i>
+          <h3>24/7</h3>
+          <p>Support</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stat-card">
+          <i class="fas fa-percent"></i>
+          <h3>Up to 40%</h3>
+          <p>Discounts</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hotels Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2><i class="fas fa-hotel"></i> Featured Hotels</h2>
+        <a href="#" class="view-all">View All</a>
+      </div>
+      <div class="row g-4">
+        <!-- Hotel Cards -->
+        [Previous hotel cards with enhanced styling]
+      </div>
+    </section>
+
+    <!-- Travel Services Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2><i class="fas fa-plane"></i> Travel Services</h2>
+        <a href="#" class="view-all">View All</a>
+      </div>
+      <div class="row g-4">
+        <!-- Travel Service Cards -->
+        [Previous travel service cards with enhanced styling]
+      </div>
+    </section>
+
+    <!-- Room Types Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2><i class="fas fa-bed"></i> Room Types</h2>
+        <a href="#" class="view-all">View All</a>
+      </div>
+      <div class="row g-4">
+        <!-- Room Type Cards -->
+        [Previous room type cards with enhanced styling]
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="dashboard-section booking-section">
+      <div class="section-header">
+        <h2><i class="fas fa-calendar-alt"></i> Quick Booking</h2>
+      </div>
+      <div class="booking-form">
+        <form class="row g-3">
+          <div class="col-md-3">
+            <label class="form-label">Destination</label>
+            <select class="form-select">
+              <option selected>Choose destination...</option>
+              <option>New York</option>
+              <option>Paris</option>
+              <option>Tokyo</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Check-in</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Check-out</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Guests</label>
+            <select class="form-select">
+              <option selected>Choose guests...</option>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3+ Guests</option>
+            </select>
+          </div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-primary btn-lg">Search Available Hotels</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <%- include('partials/footer_dashboard') %>

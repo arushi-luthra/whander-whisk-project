@@ -1,0 +1,179 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+header {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: #ffd700;
+    padding: 20px 10px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Hotel List Section */
+.hotel-list {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.hotel-list h2 {
+    color: #ffd700;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.hotel-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.hotel-list ul li {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.hotel-list ul li a {
+    text-decoration: none;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.hotel-list ul li a:hover {
+    text-decoration: underline;
+    color: #ffea00;
+}
+
+/* Interactive Map Section */
+.interactive-map {
+    padding: 20px;
+    text-align: center;
+}
+
+.interactive-map h2 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.interactive-map iframe {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Destination Grid */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.destination-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(255, 215, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #333;
+}
+
+.destination-card h3 {
+    font-size: 1.5em;
+    margin: 15px 10px 5px 10px;
+    color: #ffd700;
+}
+
+.destination-card p {
+    font-size: 1em;
+    margin: 10px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+.destination-card .btn {
+    display: block;
+    text-align: center;
+    margin: 15px 10px;
+    padding: 10px;
+    background-color: #ffd700;
+    color: #121212;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.destination-card .btn:hover {
+    background-color: #ffea00;
+    color: #000;
+}
+
+.destination-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(255, 215, 0, 0.3);
+}
+
+/* Travel Guides Section */
+.travel-guides {
+    padding: 20px;
+    background-color: #1a1a1a;
+}
+
+.travel-guides h2 {
+    text-align: center;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.travel-guides article {
+    margin: 10px auto;
+    max-width: 800px;
+    padding: 10px;
+    border-bottom: 1px solid #444;
+}
+
+.travel-guides h3 {
+    font-size: 1.3em;
+    margin-bottom: 5px;
+    color: #f0f0f0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e1e1e;
+    color: #ffd700;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #ffea00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

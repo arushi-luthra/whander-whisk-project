@@ -1,0 +1,182 @@
+<%- include('partials/header_dining') %>
+
+    <main class="container">
+        <!-- Restaurant Overview -->
+        <section class="restaurant-overview">
+            <div class="row g-4">
+                <% cuisines.forEach(cuisine=> { %>
+                    <div class="col-md-4">
+                        <div class="cuisine-card">
+                            <div class="cuisine-icon">
+                                <i class="fas <%= cuisine.icon %>"></i>
+                            </div>
+                            <h3>
+                                <%= cuisine.title %>
+                            </h3>
+                            <p>
+                                <%= cuisine.description %>
+                            </p>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-book-open"></i> Our Menus</h2>
+                <p>Curated selections for every palate</p>
+            </div>
+            <div class="row g-4">
+                <% menus.forEach(menu=> { %>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="menu-card">
+                            <div class="menu-content">
+                                <h3>
+                                    <%= menu.name %>
+                                </h3>
+                                <p>
+                                    <%= menu.time %>
+                                </p>
+                                <a href="<%= menu.link %>" class="btn btn-outline-primary">View Menu</a>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Chef's Section -->
+        <section class="chefs-section">
+            <div class="section-header">
+                <h2><i class="fas fa-hat-chef"></i> Culinary Masters</h2>
+                <p>Meet the artisans behind our exceptional cuisine</p>
+            </div>
+            <div class="row g-4">
+                <% chefs.forEach(chef=> { %>
+                    <div class="col-md-6">
+                        <div class="chef-card">
+                            <div class="chef-info">
+                                <h3>
+                                    <%= chef.name %>
+                                </h3>
+                                <p class="chef-title">
+                                    <%= chef.title %>
+                                </p>
+                                <p class="chef-bio">
+                                    <%= chef.bio %>
+                                </p>
+                                <div class="chef-specialties">
+                                    <% chef.specialties.forEach(specialty=> { %>
+                                        <span>
+                                            <%= specialty %>
+                                        </span>
+                                        <% }); %>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section class="reservations-section">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="reservation-form">
+                        <h2><i class="fas fa-calendar-alt"></i> Make a Reservation</h2>
+                        <form id="reservationForm">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label><i class="fas fa-calendar"></i> Date</label>
+                                        <input type="date" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label><i class="fas fa-clock"></i> Time</label>
+                                        <input type="time" class="form-control" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-users"></i> Guests</label>
+                                <select class="form-select" required>
+                                    <option value="">Select number of guests</option>
+                                    <option value="1-2">1-2 Guests</option>
+                                    <option value="3-4">3-4 Guests</option>
+                                    <option value="5-6">5-6 Guests</option>
+                                    <option value="7+">7+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-comment"></i> Special Requests</label>
+                                <textarea class="form-control" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-check"></i> Confirm Reservation
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="special-offers">
+                        <h2><i class="fas fa-gift"></i> Special Offers</h2>
+                        <% specialOffers.forEach(offer=> { %>
+                            <div class="offer-card">
+                                <span class="badge bg-primary">
+                                    <%= offer.badge %>
+                                </span>
+                                <h3>
+                                    <%= offer.title %>
+                                </h3>
+                                <p>
+                                    <%= offer.description %>
+                                </p>
+                                <p class="offer-timing">
+                                    <%= offer.timing %>
+                                </p>
+                            </div>
+                            <% }); %>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Private Events -->
+        <section class="events-section">
+            <div class="section-header">
+                <h2><i class="fas fa-glass-cheers"></i> Private Events</h2>
+                <p>Create memorable celebrations with our catering services</p>
+            </div>
+            <div class="row g-4">
+                <% events.forEach(event=> { %>
+                    <div class="col-md-4">
+                        <div class="event-card">
+                            <img src="<%= event.image %>" alt="<%= event.title %>">
+                            <div class="event-content">
+                                <h3>
+                                    <%= event.title %>
+                                </h3>
+                                <p>
+                                    <%= event.description %>
+                                </p>
+                                <a href="#" class="btn btn-outline-primary">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <%- include('partials/footer_dining') %>

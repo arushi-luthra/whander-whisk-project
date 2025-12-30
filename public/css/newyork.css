@@ -1,0 +1,193 @@
+/* Variables for Colors */
+:root {
+    --primary-color: #d4af37;
+    --secondary-color: #1e1e1e;
+    --text-color: #f5f5f5;
+    --card-bg: #2a2a2a;
+    --accent-color: #b8860b;
+    --btn-hover: #b8860b;
+}
+
+/* General Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    background-color: var(--primary-color);
+    color: #1e1e1e;
+    padding: 3rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+
+header p {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+}
+
+/* Main Content Styling */
+main {
+    padding: 2rem;
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 2.5rem;
+}
+
+/* Hotel Info and Amenities Section */
+.hotel-info,
+.amenities {
+    background-color: var(--card-bg);
+    border: 1px solid #444;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Amenities List Styling */
+.amenities ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+}
+
+/* Gallery Styling */
+.gallery {
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Map Styling */
+.map iframe {
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    height: 400px;
+}
+
+/* Booking Section Styling */
+.booking {
+    text-align: center;
+    background-color: var(--card-bg);
+    border: 1px solid #444;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.booking .btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: #1e1e1e;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.booking .btn:hover {
+    background-color: var(--btn-hover);
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #111;
+    color: var(--text-color);
+}
+
+footer a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+/* Popup Modal Styling */
+.popup-modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.popup-modal h3 {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* Overlay Styling for Modal */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+}
+
+/* Button Styling */
+.btn {
+    background-color: var(--primary-color);
+    color: #1e1e1e;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
+}
+
+/* Close Button Styling */
+.close-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+    background-color: #a71d2a;
+}

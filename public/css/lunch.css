@@ -1,0 +1,287 @@
+:root {
+    --primary-color: #d4af37; /* Golden accent */
+    --secondary-color: #121212; /* Deep dark background */
+    --accent-color: #ffd700; /* Bright gold for highlights */
+    --text-light: #ffffff;
+    --text-dark: #dddddd;
+    --card-bg: #1e1e1e;
+    --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    padding-top: 76px;
+    background: linear-gradient(135deg, #121212, #1a1a1a);
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0, 0, 0, 0.9) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.navbar-brand {
+    color: var(--primary-color) !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('breakfast-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text-light);
+    padding: 180px 0;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease;
+    color: var(--primary-color);
+}
+
+.hero-section .lead {
+    font-size: 1.8rem;
+    animation: fadeInUp 1s ease;
+}
+
+/* Category Cards */
+.category-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+    display: block;
+    text-decoration: none;
+    color: var(--text-light);
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    color: var(--primary-color);
+    box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+}
+
+.category-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--secondary-color);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+/* Section Header */
+.section-header h2 {
+    color: var(--text-light);
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-header h2:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--primary-color);
+}
+
+/* Menu Items */
+.menu-item {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+    height: 100%;
+    color: var(--text-light);
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(212, 175, 55, 0.3);
+}
+
+.menu-item-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.menu-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover .menu-item-image img {
+    transform: scale(1.1);
+}
+
+.menu-item-content {
+    padding: 25px;
+}
+
+.menu-item-content h3 {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.dietary-info span {
+    display: inline-block;
+    padding: 5px 15px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 20px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    color: var(--accent-color);
+}
+
+/* Beverage Section */
+.beverage-item {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: var(--card-shadow);
+    height: 100%;
+    color: var(--text-light);
+}
+
+.beverage-item h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.beverage-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px dashed rgba(255, 215, 0, 0.1);
+}
+
+.beverage-list li:last-child {
+    border-bottom: none;
+}
+
+/* Footer */
+.footer {
+    background: var(--secondary-color);
+    color: var(--text-light);
+    padding: 80px 0 30px;
+    margin-top: 80px;
+}
+
+.footer h5 {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.social-links a {
+    color: var(--text-light);
+    margin-right: 20px;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero-section {
+        padding: 120px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 100px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .menu-item, .beverage-item {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .menu-item-content h3 {
+        font-size: 1.3rem;
+    }
+}

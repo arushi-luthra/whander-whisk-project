@@ -1,0 +1,136 @@
+:root {
+    --primary-color: #d4af37; /* Gold Accent */
+    --background-dark: #1a1a1a;
+    --card-bg: #2e2e2e;
+    --header-footer-bg: #111;
+    --text-light: #f0e6d2;
+    --text-dark: #bfa76a;
+    --card-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(135deg, #121212, #1f1f1f);
+    color: var(--text-light);
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: var(--header-footer-bg);
+    color: var(--primary-color);
+    padding: 60px 20px;
+    box-shadow: var(--card-shadow);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.6rem;
+    font-style: italic;
+    opacity: 0.85;
+    color: var(--text-light);
+}
+
+/* Menu Section */
+.menu-section {
+    padding: 60px 20px;
+}
+
+.menu-section h1 {
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Menu List */
+.menu-section ul {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: auto;
+}
+
+.menu-section li {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 25px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-section li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Menu Item Titles */
+.menu-section h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Menu Description */
+.menu-section p {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: var(--text-light);
+}
+
+/* Price Styling */
+.price {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background: var(--header-footer-bg);
+    color: var(--text-light);
+    padding: 30px;
+    margin-top: 60px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.8rem;
+    }
+
+    header p {
+        font-size: 1.4rem;
+    }
+
+    .menu-section h1 {
+        font-size: 2.4rem;
+    }
+
+    .menu-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .menu-section p {
+        font-size: 1.1rem;
+    }
+
+    .price {
+        font-size: 1.5rem;
+    }
+}

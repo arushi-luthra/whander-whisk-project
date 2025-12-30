@@ -1,0 +1,96 @@
+<%- include('partials/header_contact') %>
+    <!-- Hero -->
+    <section class="hero-section">
+        <h1>
+            <%= heroTitle %>
+        </h1>
+        <p class="lead">
+            <%= heroSubtitle %>
+        </p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row g-4">
+            <!-- Contact Info -->
+            <div class="col-lg-4">
+                <div class="info-card text-center">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>
+                        <%= address %>
+                    </p>
+                </div>
+                <div class="info-card text-center">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <p>
+                        <%= phoneNumbers.join('<br>') %>
+                    </p>
+                </div>
+                <div class="info-card text-center">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>
+                        <%= emailAddresses.join('<br>') %>
+                    </p>
+                </div>
+                <div class="social-links text-center mt-3">
+                    <% socialLinks.forEach(function(link) { %>
+                        <a href="<%= link.url %>"><i class="fab fa-<%= link.platform %>"></i></a>
+                        <% }); %>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-8">
+                <div class="contact-form">
+                    <h2>
+                        <%= formTitle %>
+                    </h2>
+                    <p class="mb-4">
+                        <%= formDescription %>
+                    </p>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name"
+                                        required />
+                                    <label for="name">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email"
+                                        required />
+                                    <label for="email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject"
+                                        required />
+                                    <label for="subject">Subject</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Your Message" id="message"
+                                        style="height: 150px" required></textarea>
+                                    <label for="message">Your Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12 text-end">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+    <%- include('partials/footer_contact') %>

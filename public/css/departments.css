@@ -1,0 +1,243 @@
+:root {
+    --primary-color: #d4af37; /* Golden Accent */
+    --secondary-color: #121212; /* Dark Background */
+    --accent-color: #c8a97e; /* Lighter Gold */
+    --text-light: #ffffff; /* Light Text */
+    --text-dark: #f5f5f5; /* Darker Text */
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    padding-top: 76px;
+    background: linear-gradient(135deg, #121212, #1c1c1c);
+    color: var(--text-light);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('hotel-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 100px 0;
+    margin-bottom: 50px;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    color: var(--primary-color);
+    animation: fadeInDown 1s ease;
+}
+
+.hero-section .lead {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    animation: fadeInUp 1s ease;
+}
+
+/* Main Content */
+.main-content {
+    padding: 50px 0;
+}
+
+/* Service Cards */
+.service-card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    height: 100%;
+    color: var(--text-light);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-icon i {
+    font-size: 2rem;
+    color: var(--text-light);
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.service-card .btn {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    color: #000;
+}
+
+.service-card .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+}
+
+/* Booking Section */
+.booking-section {
+    margin: 80px 0;
+    padding: 60px;
+    background: linear-gradient(45deg, rgba(200, 169, 126, 0.1), rgba(212, 175, 55, 0.1));
+    border-radius: 20px;
+    color: var(--text-light);
+}
+
+.booking-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.booking-section .btn-success {
+    background: var(--primary-color);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.booking-section .btn-success:hover {
+    background: var(--accent-color);
+    transform: translateY(-3px);
+}
+
+/* Navbar Styles */
+.navbar {
+    background: rgba(26, 26, 26, 0.95) !important;
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    color: var(--primary-color) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    position: relative;
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 80%;
+}
+
+/* Footer */
+footer {
+    background: var(--secondary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 50px;
+}
+
+/* Social Links */
+.social-links a {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .service-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .booking-section {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .card-icon i {
+        font-size: 1.5rem;
+    }
+
+    .service-card h3 {
+        font-size: 1.3rem;
+    }
+}

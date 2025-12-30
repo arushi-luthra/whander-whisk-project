@@ -1,0 +1,200 @@
+:root {
+    --primary-color: #d4af37; /* Golden Accent */
+    --secondary-color: #121212; /* Deep Dark Background */
+    --text-light: #f5f5f5;
+    --text-dark: #1a1a1a;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    color: var(--text-light);
+    padding-top: 80px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--secondary-color) !important;
+}
+
+.navbar-brand,
+.nav-link {
+    color: var(--text-light) !important;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('/contact.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 80vh;
+    color: var(--text-light);
+    text-align: center;
+    padding: 120px 20px 80px;
+}
+
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.hero-section .lead {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #ddd;
+    margin-top: 15px;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+/* Cards & Contact Form */
+.info-card,
+.contact-form {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    color: var(--text-light);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover,
+.contact-form:hover {
+    transform: scale(1.02);
+}
+
+.info-card i {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.info-card h3 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.info-card p {
+    color: #bbb;
+}
+
+/* Form Styles */
+.form-floating > label {
+    color: #aaa;
+}
+
+.form-control {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 1rem;
+    font-size: 1rem;
+    color: var(--text-light);
+    border: 1px solid #444;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+    background: #222;
+}
+
+/* Button Styles */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color), #b79e31);
+    border: none;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #000;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+}
+
+/* Social Links */
+.social-links a {
+    background: var(--glass-bg);
+    color: var(--primary-color);
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 6px;
+    font-size: 1.1rem;
+    border: 1px solid var(--glass-border);
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--primary-color);
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 50px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1.2rem;
+    }
+
+    .info-card,
+    .contact-form {
+        padding: 20px;
+    }
+}

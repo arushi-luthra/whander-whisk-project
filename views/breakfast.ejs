@@ -1,0 +1,132 @@
+<%- include('partials/header_breakfast') %>
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4"><%= menuTitle %></h1>
+            <p class="lead"><%= menuSubtitle %></p>
+        </div>
+    </header>
+    
+    <main class="container">
+        <!-- Menu Categories -->
+        <section class="menu-categories mb-5">
+            <div class="row g-4">
+                <% categories.forEach(function(category) { %>
+                    <div class="col-md-3">
+                        <a href="#<%= category.id %>" class="category-card">
+                            <div class="category-icon">
+                                <i class="fas <%= category.icon %>"></i>
+                            </div>
+                            <h3><%= category.name %></h3>
+                        </a>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+    
+        <!-- Continental Section -->
+        <section id="continental" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-bread-slice"></i> Continental Breakfast</h2>
+                <p>Classic morning favorites</p>
+            </div>
+            <div class="row g-4">
+                <% continentalItems.forEach(function(item) { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3><%= item.name %> <span class="price">$<%= item.price %></span></h3>
+                                <p><%= item.description %></p>
+                                <% if (item.dietary) { %>
+                                    <div class="dietary-info">
+                                        <span><i class="fas fa-leaf"></i> <%= item.dietary %></span>
+                                    </div>
+                                <% } %>
+                            </div>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+    
+        <!-- Egg Specialties -->
+        <section id="eggs" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-egg"></i> Egg Specialties</h2>
+                <p>Farm-fresh eggs prepared to perfection</p>
+            </div>
+            <div class="row g-4">
+                <% eggItems.forEach(function(item) { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3><%= item.name %> <span class="price">$<%= item.price %></span></h3>
+                                <p><%= item.description %></p>
+                            </div>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+    
+        <!-- Healthy Options -->
+        <section id="healthy" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-seedling"></i> Healthy Start</h2>
+                <p>Nutritious and delicious options</p>
+            </div>
+            <div class="row g-4">
+                <% healthyItems.forEach(function(item) { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3><%= item.name %> <span class="price">$<%= item.price %></span></h3>
+                                <p><%= item.description %></p>
+                                <% if (item.dietary) { %>
+                                    <div class="dietary-info">
+                                        <span><i class="fas fa-leaf"></i> <%= item.dietary %></span>
+                                    </div>
+                                <% } %>
+                            </div>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+    
+        <!-- Beverages -->
+        <section id="beverages" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-coffee"></i> Beverages</h2>
+                <p>Premium coffee and refreshing drinks</p>
+            </div>
+            <div class="row g-4">
+                <% beverageItems.forEach(function(item) { %>
+                    <div class="col-md-4">
+                        <div class="beverage-item">
+                            <h3><%= item.name %></h3>
+                            <ul class="beverage-list">
+                                <% item.drinks.forEach(function(drink) { %>
+                                    <li><%= drink.name %> <span class="price">$<%= drink.price %></span></li>
+                                <% }) %>
+                            </ul>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+    </main>
+    
+
+    <!-- Footer -->
+
+    <%- include('partials/footer_breakfast') %>

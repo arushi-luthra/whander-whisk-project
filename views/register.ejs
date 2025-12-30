@@ -1,0 +1,35 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register</title>
+</head>
+<body>
+    <h1>Sign Up</h1>
+    <form id="registerForm">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+    </form>
+</body>
+<script src="/scripts.js"></script>
+</html> -->
+
+<%- include('partials/header_register') %>
+
+    <body background="/pool.jpg"> <!-- Background image added here -->
+
+        <div class="container">
+            <div class="register-box">
+                <h2>Wander Whisk</h2>
+                <p>Create your account to start exploring luxury and comfort.</p>
+                <form id="registerForm">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" placeholder="Enter your username" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+
+                    <button type="submit">Register</button>
+                </form>
+                <p class="success-message" id="successMessage">Registration successful!</p>
+                <%- include('partials/footer_register') %>

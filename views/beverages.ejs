@@ -1,0 +1,24 @@
+<%- include('partials/header_beverages') %>
+
+    <main>
+        <section class="menu-section">
+            <h1>Desserts & Beverages</h1>
+            <ul>
+                <% menu.forEach(item=> { %>
+                    <li>
+                        <h3>
+                            <%= item.name %>
+                        </h3>
+                        <p>
+                            <%= item.description %>
+                        </p>
+                        <p class="price">$<%= item.price %>
+                        </p>
+                    </li>
+                    <% }) %>
+            </ul>
+        </section>
+    </main>
+
+
+    <%- include('partials/footer_beverages') %>

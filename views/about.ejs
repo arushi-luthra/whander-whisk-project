@@ -1,0 +1,70 @@
+<%- include('partials/header_about') %>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+
+        <!-- Welcome -->
+        <section class="text-center mb-5">
+            <div class="glass mx-auto" style="max-width: 800px;">
+                <img src="<%= aboutData.logoUrl %>" alt="Wander Whisk Logo" style="max-width: 180px;" class="mb-3">
+                <p class="lead">
+                    <%= aboutData.description %>
+                </p>
+            </div>
+        </section>
+
+        <!-- Who We Are -->
+        <section class="mb-5">
+            <h2 class="section-title">Who We Are</h2>
+            <div class="glass mx-auto" style="max-width: 900px;">
+                <p>
+                    <%= aboutData.whoWeAre %>
+                </p>
+            </div>
+        </section>
+
+        <!-- What We Offer -->
+        <section class="mb-5">
+            <h2 class="section-title">What We Offer</h2>
+            <div class="row g-4">
+                <% aboutData.offers.forEach(offer=> { %>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="glass text-center card h-100">
+                            <i class="<%= offer.icon %>"></i>
+                            <h5>
+                                <%= offer.title %>
+                            </h5>
+                            <p>
+                                <%= offer.text %>
+                            </p>
+                        </div>
+                    </div>
+                    <% }) %>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="mb-5">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="row g-4">
+                <% aboutData.whyChooseUs.forEach(item=> { %>
+                    <div class="col-md-3">
+                        <div class="glass text-center card h-100">
+                            <i class="<%= item.icon %>"></i>
+                            <h5>
+                                <%= item.title %>
+                            </h5>
+                            <p>
+                                <%= item.text %>
+                            </p>
+                        </div>
+                    </div>
+                    <% }) %>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <%- include('partials/footer_about') %>

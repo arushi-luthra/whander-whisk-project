@@ -1,0 +1,147 @@
+<%- include('partials/header_dinner') %>
+
+
+    <main class="container">
+        <!-- Menu Categories -->
+        <section class="menu-categories mb-5">
+            <div class="row g-4">
+                <% menu.categories.forEach(category=> { %>
+                    <div class="col-md-3">
+                        <a href="#<%= category.id %>" class="category-card">
+                            <div class="category-icon">
+                                <i class="<%= category.icon %>"></i>
+                            </div>
+                            <h3>
+                                <%= category.name %>
+                            </h3>
+                        </a>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Appetizers Section -->
+        <section id="appetizers" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-cheese"></i> Appetizers</h2>
+                <p>
+                    <%= menu.categories[0].description %>
+                </p>
+            </div>
+            <div class="row g-4">
+                <% menu.items.appetizers.forEach(item=> { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3>
+                                    <%= item.name %> <span class="price">$<%= item.price %></span>
+                                </h3>
+                                <p>
+                                    <%= item.description %>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Main Course Section -->
+        <section id="entrees" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-utensils"></i> Main Course</h2>
+                <p>
+                    <%= menu.categories[1].description %>
+                </p>
+            </div>
+            <div class="row g-4">
+                <% menu.items.entrees.forEach(item=> { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3>
+                                    <%= item.name %> <span class="price">$<%= item.price %></span>
+                                </h3>
+                                <p>
+                                    <%= item.description %>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Seafood Section -->
+        <section id="seafood" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-fish"></i> Seafood</h2>
+                <p>
+                    <%= menu.categories[2].description %>
+                </p>
+            </div>
+            <div class="row g-4">
+                <% menu.items.seafood.forEach(item=> { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3>
+                                    <%= item.name %> <span class="price">$<%= item.price %></span>
+                                </h3>
+                                <p>
+                                    <%= item.description %>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+
+        <!-- Desserts Section -->
+        <section id="desserts" class="menu-section">
+            <div class="section-header">
+                <h2><i class="fas fa-ice-cream"></i> Desserts</h2>
+                <p>
+                    <%= menu.categories[3].description %>
+                </p>
+            </div>
+            <div class="row g-4">
+                <% menu.items.desserts.forEach(item=> { %>
+                    <div class="col-md-6">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="<%= item.image %>" alt="<%= item.name %>">
+                            </div>
+                            <div class="menu-item-content">
+                                <h3>
+                                    <%= item.name %> <span class="price">$<%= item.price %></span>
+                                </h3>
+                                <p>
+                                    <%= item.description %>
+                                </p>
+                                <% if (item.note) { %>
+                                    <small>
+                                        <%= item.note %>
+                                    </small>
+                                    <% } %>
+                            </div>
+                        </div>
+                    </div>
+                    <% }); %>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <%- include('partials/footer_dinner') %>

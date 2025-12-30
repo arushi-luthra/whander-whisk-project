@@ -1,0 +1,48 @@
+<%- include('partials/header_hotel') %>
+
+    <!-- Hero Section -->
+
+
+    <!-- Booking Section -->
+    <main class="container booking-section">
+        <div class="row g-4">
+            <!-- Booking Form -->
+            <div class="col-lg-8">
+                <div class="booking-form-container">
+                    <h2><i class="fas fa-hotel"></i> Book Your Stay</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label>Select Property</label>
+                            <select class="form-select">
+                                <option value="">Choose...</option>
+                                <option>Paradise Resort Maldives</option>
+                                <option>Eiffel Elegance Hotel Paris</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label>Check-In</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label>Check-Out</label>
+                                <input type="date" class="form-control">
+                            </div>
+                        </div>
+                        <button class="btn btn-primary mt-4 w-100">Check Availability</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="col-lg-4">
+                <div class="booking-summary">
+                    <h2>Booking Summary</h2>
+                    <div class="summary-item"><span>Selected Property</span><span>-</span></div>
+                    <div class="total"><span>Total</span><span>$0</span></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer_hotel') %>
